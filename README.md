@@ -32,7 +32,6 @@ Sou docente de tecnologia e desenvolvedor **Full Stack & Mobile**, unindo experi
 
 | Projeto | Stack | Descrição |
 | :--- | :--- | :--- |
-| [**portal-educacional**](https://github.com/RauniCosta/portal-educacional) | React 19, Vite, Tailwind, Supabase | Portal educacional híbrido com sala de aula interativa, CMS docente, quizzes JSON e fluxo de importação NotebookLM |
 | [**portal-retro-tv**](https://github.com/RauniCosta/portal-retro-tv) | Linux, Python, Shell, Pegasus | Central de entretenimento retrô, filmes e streaming controlada por gamepad USB em hardware antigo |
 | [**HelpDesk**](https://github.com/RauniCosta/HelpDesk) | C#, .NET, SignalR, SQLite | Sistema escolar de chamados técnicos com API REST, Portal Web MVC e App Desktop |
 | [**portal_docente**](https://github.com/RauniCosta/portal_docente) | Flutter, Dart | Aplicativo multiplataforma para cadastro e alocação de turmas e escalas docentes |
