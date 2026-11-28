@@ -32,6 +32,8 @@ Sou docente de tecnologia e desenvolvedor **Full Stack & Mobile**, unindo experi
 
 | Projeto | Stack | Descrição |
 | :--- | :--- | :--- |
+| [**HoraEscala**](https://github.com/RauniCosta/HoraEscala) | Kotlin, Jetpack Compose, Room | App Android offline-first para importação de espelho de ponto PDF, cálculo de banco de horas por verbas e agendamento de compensações |
+| [**dev-dashboard**](https://github.com/RauniCosta/dev-dashboard) | Python 3, TUI, Web | Dashboard ultraleve zero-dependências para monitorar hardware Linux, runtime e telemetria de tokens de IA |
 | [**portal-retro-tv**](https://github.com/RauniCosta/portal-retro-tv) | Linux, Python, Shell, Pegasus | Central de entretenimento retrô, filmes e streaming controlada por gamepad USB em hardware antigo |
 | [**HelpDesk**](https://github.com/RauniCosta/HelpDesk) | C#, .NET, SignalR, SQLite | Sistema escolar de chamados técnicos com API REST, Portal Web MVC e App Desktop |
 | [**portal_docente**](https://github.com/RauniCosta/portal_docente) | Flutter, Dart | Aplicativo multiplataforma para cadastro e alocação de turmas e escalas docentes |
